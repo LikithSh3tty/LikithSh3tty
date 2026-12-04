@@ -1843,13 +1843,18 @@
   {
    "date": "2026-12-03",
    "level": 1,
-   "count": 5
+   "count": 6
+  },
+  {
+   "date": "2026-12-04",
+   "level": 1,
+   "count": 2
   }
  ],
  "stats": {
-  "total": 928,
-  "current_streak": 138,
-  "longest_streak": 138,
+  "total": 931,
+  "current_streak": 139,
+  "longest_streak": 139,
   "best_day": {
    "date": "2026-07-29",
    "count": 44
